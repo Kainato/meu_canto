@@ -1,0 +1,520 @@
+{
+  "templates": [
+    {
+      "id": "estudos",
+      "name": "Estudos",
+      "subtitle": "Foco sereno para leituras, aulas e resumos",
+      "packId": "estudio-exemplo",
+      "accentColor": "#7BA891",
+      "background": {
+        "mode": "gradiente",
+        "solidColor": "#141D1A",
+        "gradientFrom": "#131C19",
+        "gradientTo": "#1D2C26",
+        "gradientAngle": 140,
+        "pattern": "pontos",
+        "vignette": true
+      },
+      "zones": [
+        {
+          "packObjectId": "ex-quadro",
+          "label": "Aulas & Leituras",
+          "col": 1,
+          "row": 1,
+          "colSpan": 3,
+          "rowSpan": 3,
+          "recolorColor": "#2D4A3F",
+          "recolorIntensity": 0.85,
+          "textColor": "#E6F2EC"
+        },
+        {
+          "packObjectId": "ex-mesa",
+          "label": "Material do dia",
+          "col": 1,
+          "row": 5,
+          "colSpan": 4,
+          "rowSpan": 2,
+          "recolorColor": null,
+          "textColor": "#F1F5F9"
+        },
+        {
+          "packObjectId": "ex-prateleira",
+          "label": "Referências",
+          "col": 5,
+          "row": 1,
+          "colSpan": 4,
+          "rowSpan": 1,
+          "recolorColor": "#3A5448",
+          "recolorIntensity": 0.8,
+          "textColor": "#E6F2EC"
+        }
+      ],
+      "decor": [
+        {
+          "packObjectId": "ex-ramo",
+          "xPct": 0.84,
+          "yPct": 0.52,
+          "wPct": 0.1,
+          "recolorColor": "#7BA891",
+          "recolorIntensity": 0.82,
+          "opacity": 0.8,
+          "rotation": -6
+        },
+        {
+          "packObjectId": "ex-orbe",
+          "xPct": 0.82,
+          "yPct": 0.12,
+          "wPct": 0.12,
+          "recolorColor": "#9BC4AE",
+          "recolorIntensity": 0.85,
+          "opacity": 0.22,
+          "rotation": 0
+        }
+      ],
+      "mind": {
+        "kind": "metas",
+        "label": "Metas da semana",
+        "checklist": [
+          "Revisar anotações da aula",
+          "Ler 30 páginas por dia",
+          "Concluir lista de exercícios"
+        ],
+        "bulletStyle": "bolinha",
+        "fontFamily": "Lora",
+        "fontSize": 15,
+        "xPct": 0.62,
+        "yPct": 0.3,
+        "wPct": 0.21,
+        "hPct": 0.26,
+        "bgColor": "#111A16",
+        "bgOpacity": 0.84,
+        "borderColor": "#456858",
+        "borderWidth": 1,
+        "textColor": "#E6F2EC",
+        "accentColor": "#7BA891"
+      }
+    },
+    {
+      "id": "gamer",
+      "name": "Gamer",
+      "subtitle": "Contraste escuro para jogos, Discord e mídia",
+      "packId": "estudio-exemplo",
+      "accentColor": "#5EC4D4",
+      "background": {
+        "mode": "gradiente",
+        "solidColor": "#0D101B",
+        "gradientFrom": "#0B0E18",
+        "gradientTo": "#1A162D",
+        "gradientAngle": 125,
+        "pattern": "linhas",
+        "vignette": true
+      },
+      "zones": [
+        {
+          "packObjectId": "ex-gaveta",
+          "label": "Launchers",
+          "col": 1,
+          "row": 1,
+          "colSpan": 2,
+          "rowSpan": 4,
+          "recolorColor": null,
+          "textColor": "#E2E8F0"
+        },
+        {
+          "packObjectId": "ex-mesa",
+          "label": "Jogos favoritos",
+          "col": 4,
+          "row": 5,
+          "colSpan": 5,
+          "rowSpan": 2,
+          "recolorColor": null,
+          "textColor": "#F1F5F9"
+        },
+        {
+          "packObjectId": "ex-prateleira",
+          "label": "Comunidade & Stream",
+          "col": 4,
+          "row": 1,
+          "colSpan": 4,
+          "rowSpan": 1,
+          "recolorColor": "#2D4263",
+          "recolorIntensity": 0.88,
+          "textColor": "#DCEBF7"
+        }
+      ],
+      "decor": [
+        {
+          "packObjectId": "ex-orbe",
+          "xPct": 0.78,
+          "yPct": 0.14,
+          "wPct": 0.14,
+          "recolorColor": "#5EC4D4",
+          "recolorIntensity": 0.9,
+          "opacity": 0.28,
+          "rotation": 0
+        },
+        {
+          "packObjectId": "ex-arco",
+          "xPct": 0.72,
+          "yPct": 0.36,
+          "wPct": 0.13,
+          "recolorColor": "#2C244A",
+          "recolorIntensity": 0.88,
+          "opacity": 0.65,
+          "rotation": 0
+        }
+      ],
+      "mind": {
+        "kind": "contagem",
+        "label": "Próximo lançamento",
+        "countdownLabel": "Noite de jogatina",
+        "daysAhead": 14,
+        "fontFamily": "Bebas Neue",
+        "fontSize": 18,
+        "xPct": 0.7,
+        "yPct": 0.22,
+        "wPct": 0.18,
+        "hPct": 0.2,
+        "bgColor": "#111322",
+        "bgOpacity": 0.82,
+        "borderColor": "#3C7B8A",
+        "borderWidth": 1.2,
+        "textColor": "#F1F5F9",
+        "accentColor": "#5EC4D4"
+      }
+    },
+    {
+      "id": "aconchegante",
+      "name": "Aconchegante",
+      "subtitle": "Tons quentes de madeira, café e calma",
+      "packId": "estudio-exemplo",
+      "accentColor": "#E09F3E",
+      "background": {
+        "mode": "gradiente",
+        "solidColor": "#1C1612",
+        "gradientFrom": "#19130F",
+        "gradientTo": "#2A1F18",
+        "gradientAngle": 145,
+        "pattern": "grao",
+        "vignette": true
+      },
+      "zones": [
+        {
+          "packObjectId": "ex-mesa",
+          "label": "Uso diário",
+          "col": 1,
+          "row": 4,
+          "colSpan": 4,
+          "rowSpan": 3,
+          "recolorColor": null,
+          "textColor": "#F7EDE0"
+        },
+        {
+          "packObjectId": "ex-prateleira",
+          "label": "Leitura & Música",
+          "col": 1,
+          "row": 1,
+          "colSpan": 4,
+          "rowSpan": 1,
+          "recolorColor": "#6B4E37",
+          "recolorIntensity": 0.8,
+          "textColor": "#F7EDE0"
+        },
+        {
+          "packObjectId": "ex-quadro",
+          "label": "Lembranças",
+          "col": 6,
+          "row": 1,
+          "colSpan": 3,
+          "rowSpan": 3,
+          "recolorColor": "#594132",
+          "recolorIntensity": 0.85,
+          "textColor": "#F7EDE0"
+        }
+      ],
+      "decor": [
+        {
+          "packObjectId": "ex-orbe",
+          "xPct": 0.8,
+          "yPct": 0.16,
+          "wPct": 0.12,
+          "recolorColor": "#E09F3E",
+          "recolorIntensity": 0.9,
+          "opacity": 0.32,
+          "rotation": 0
+        },
+        {
+          "packObjectId": "ex-ramo",
+          "xPct": 0.82,
+          "yPct": 0.44,
+          "wPct": 0.1,
+          "recolorColor": "#B38A5A",
+          "recolorIntensity": 0.8,
+          "opacity": 0.78,
+          "rotation": 8
+        }
+      ],
+      "mind": {
+        "kind": "frase-mes",
+        "label": "Frase do mês",
+        "body": "Um café quente, uma mesa limpa e um passo de cada vez.",
+        "quoteTheme": "aconchego e calma",
+        "fontFamily": "Fraunces",
+        "fontSize": 22,
+        "xPct": 0.46,
+        "yPct": 0.56,
+        "wPct": 0.27,
+        "hPct": 0.21,
+        "bgColor": "#201712",
+        "bgOpacity": 0.85,
+        "borderColor": "#7C5A3B",
+        "borderWidth": 1,
+        "textColor": "#F7EDE0",
+        "accentColor": "#E09F3E"
+      }
+    },
+    {
+      "id": "minimalista",
+      "name": "Minimalista",
+      "subtitle": "Grafite limpo com máximo respiro visual",
+      "packId": "estudio-exemplo",
+      "accentColor": "#CBD5E1",
+      "background": {
+        "mode": "solido",
+        "solidColor": "#14161B",
+        "gradientFrom": "#14161B",
+        "gradientTo": "#1A1E26",
+        "gradientAngle": 135,
+        "pattern": "nenhum",
+        "vignette": true
+      },
+      "zones": [
+        {
+          "packObjectId": "ex-prateleira",
+          "label": "Essenciais",
+          "col": 1,
+          "row": 1,
+          "colSpan": 4,
+          "rowSpan": 1,
+          "recolorColor": "#353C49",
+          "recolorIntensity": 0.85,
+          "textColor": "#E2E8F0"
+        },
+        {
+          "packObjectId": "ex-gaveta",
+          "label": "Arquivo",
+          "col": 1,
+          "row": 3,
+          "colSpan": 2,
+          "rowSpan": 3,
+          "recolorColor": null,
+          "textColor": "#E2E8F0"
+        }
+      ],
+      "decor": [
+        {
+          "packObjectId": "ex-divisor",
+          "xPct": 0.62,
+          "yPct": 0.48,
+          "wPct": 0.24,
+          "recolorColor": "#CBD5E1",
+          "recolorIntensity": 0.85,
+          "opacity": 0.65,
+          "rotation": 0
+        },
+        {
+          "packObjectId": "ex-arco",
+          "xPct": 0.78,
+          "yPct": 0.22,
+          "wPct": 0.12,
+          "recolorColor": "#282E3B",
+          "recolorIntensity": 0.9,
+          "opacity": 0.65,
+          "rotation": 0
+        }
+      ],
+      "mind": {
+        "kind": "texto",
+        "label": "",
+        "body": "Menos ruído. Mais clareza.",
+        "fontFamily": "Outfit",
+        "fontSize": 36,
+        "xPct": 0.56,
+        "yPct": 0.34,
+        "wPct": 0.32,
+        "hPct": 0.14,
+        "bgColor": "#14161B",
+        "bgOpacity": 0,
+        "borderColor": "#2B3242",
+        "borderWidth": 0,
+        "textColor": "#F1F5F9",
+        "accentColor": "#CBD5E1"
+      }
+    },
+    {
+      "id": "criativo",
+      "name": "Criativo",
+      "subtitle": "Terracota, formas orgânicas e espaço para ideias",
+      "packId": "estudio-exemplo",
+      "accentColor": "#D48166",
+      "background": {
+        "mode": "gradiente",
+        "solidColor": "#1D1516",
+        "gradientFrom": "#1B1417",
+        "gradientTo": "#2A1B1D",
+        "gradientAngle": 150,
+        "pattern": "pontos",
+        "vignette": true
+      },
+      "zones": [
+        {
+          "packObjectId": "ex-quadro",
+          "label": "Referências & Arte",
+          "col": 1,
+          "row": 1,
+          "colSpan": 3,
+          "rowSpan": 3,
+          "recolorColor": "#633834",
+          "recolorIntensity": 0.82,
+          "textColor": "#F8EBE6"
+        },
+        {
+          "packObjectId": "ex-mesa",
+          "label": "Em produção",
+          "col": 1,
+          "row": 5,
+          "colSpan": 4,
+          "rowSpan": 2,
+          "recolorColor": null,
+          "textColor": "#F8EBE6"
+        },
+        {
+          "packObjectId": "ex-prateleira",
+          "label": "Ferramentas",
+          "col": 5,
+          "row": 1,
+          "colSpan": 3,
+          "rowSpan": 1,
+          "recolorColor": "#593E42",
+          "recolorIntensity": 0.82,
+          "textColor": "#F8EBE6"
+        }
+      ],
+      "decor": [
+        {
+          "packObjectId": "ex-orbe",
+          "xPct": 0.78,
+          "yPct": 0.14,
+          "wPct": 0.13,
+          "recolorColor": "#D48166",
+          "recolorIntensity": 0.9,
+          "opacity": 0.36,
+          "rotation": 0
+        },
+        {
+          "packObjectId": "ex-ramo",
+          "xPct": 0.85,
+          "yPct": 0.48,
+          "wPct": 0.09,
+          "recolorColor": "#D4A383",
+          "recolorIntensity": 0.85,
+          "opacity": 0.78,
+          "rotation": -10
+        }
+      ],
+      "mind": {
+        "kind": "moodboard",
+        "label": "Mood do projeto",
+        "fontFamily": "Caveat",
+        "fontSize": 14,
+        "xPct": 0.54,
+        "yPct": 0.34,
+        "wPct": 0.27,
+        "hPct": 0.38,
+        "bgColor": "#1C1416",
+        "bgOpacity": 0.86,
+        "borderColor": "#7B4B44",
+        "borderWidth": 1,
+        "textColor": "#F8EBE6",
+        "accentColor": "#D48166"
+      }
+    },
+    {
+      "id": "trabalho",
+      "name": "Trabalho",
+      "subtitle": "Organização executiva com metas e calendário",
+      "packId": "estudio-exemplo",
+      "accentColor": "#6FA8DC",
+      "background": {
+        "mode": "gradiente",
+        "solidColor": "#11161F",
+        "gradientFrom": "#0F141D",
+        "gradientTo": "#1A2332",
+        "gradientAngle": 135,
+        "pattern": "linhas",
+        "vignette": true
+      },
+      "zones": [
+        {
+          "packObjectId": "ex-mesa",
+          "label": "Em andamento",
+          "col": 1,
+          "row": 1,
+          "colSpan": 4,
+          "rowSpan": 2,
+          "recolorColor": null,
+          "textColor": "#F1F5F9"
+        },
+        {
+          "packObjectId": "ex-prateleira",
+          "label": "Reuniões & Apps",
+          "col": 1,
+          "row": 4,
+          "colSpan": 4,
+          "rowSpan": 1,
+          "recolorColor": "#2F4562",
+          "recolorIntensity": 0.82,
+          "textColor": "#E2EBF5"
+        },
+        {
+          "packObjectId": "ex-gaveta",
+          "label": "Documentos",
+          "col": 1,
+          "row": 6,
+          "colSpan": 2,
+          "rowSpan": 2,
+          "recolorColor": null,
+          "textColor": "#E2EBF5"
+        }
+      ],
+      "decor": [
+        {
+          "packObjectId": "ex-divisor",
+          "xPct": 0.61,
+          "yPct": 0.56,
+          "wPct": 0.28,
+          "recolorColor": "#6FA8DC",
+          "recolorIntensity": 0.8,
+          "opacity": 0.55,
+          "rotation": 0
+        }
+      ],
+      "mind": {
+        "kind": "calendario",
+        "label": "Calendário",
+        "fontFamily": "Plus Jakarta Sans",
+        "fontSize": 13,
+        "xPct": 0.66,
+        "yPct": 0.14,
+        "wPct": 0.23,
+        "hPct": 0.36,
+        "bgColor": "#101621",
+        "bgOpacity": 0.88,
+        "borderColor": "#364B68",
+        "borderWidth": 1,
+        "textColor": "#E2EBF5",
+        "accentColor": "#6FA8DC"
+      }
+    }
+  ]
+}

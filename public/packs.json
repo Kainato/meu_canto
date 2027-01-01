@@ -1,0 +1,108 @@
+{
+  "packs": [
+    {
+      "id": "estudio-exemplo",
+      "name": "Estúdio Exemplo",
+      "cover": "/packs/estudio-exemplo/capa.png",
+      "objects": [
+        {
+          "id": "ex-mesa",
+          "name": "Mesa",
+          "category": "zonas",
+          "image": "/packs/estudio-exemplo/mesa.png",
+          "defaultCols": 3,
+          "defaultRows": 2,
+          "recolorable": false,
+          "description": "Substitua mesa.png pela sua imagem"
+        },
+        {
+          "id": "ex-prateleira",
+          "name": "Prateleira",
+          "category": "zonas",
+          "image": "/packs/estudio-exemplo/prateleira.png",
+          "defaultCols": 4,
+          "defaultRows": 1,
+          "recolorable": true,
+          "defaultColor": "#4A5568",
+          "description": "Substitua prateleira.png pela sua imagem"
+        },
+        {
+          "id": "ex-quadro",
+          "name": "Quadro",
+          "category": "zonas",
+          "image": "/packs/estudio-exemplo/quadro.png",
+          "defaultCols": 3,
+          "defaultRows": 2,
+          "recolorable": true,
+          "defaultColor": "#3B5C4E",
+          "description": "Substitua quadro.png pela sua imagem"
+        },
+        {
+          "id": "ex-gaveta",
+          "name": "Gaveta",
+          "category": "zonas",
+          "image": "/packs/estudio-exemplo/gaveta.png",
+          "defaultCols": 2,
+          "defaultRows": 3,
+          "recolorable": false,
+          "description": "Substitua gaveta.png pela sua imagem"
+        },
+        {
+          "id": "ex-cartao-mente",
+          "name": "Cartão de frase",
+          "category": "mente",
+          "image": "/packs/estudio-exemplo/cartao-mente.png",
+          "defaultWidth": 420,
+          "defaultHeight": 180,
+          "recolorable": true,
+          "defaultColor": "#1E2430",
+          "description": "Base PNG para frases ou lembretes"
+        },
+        {
+          "id": "ex-arco",
+          "name": "Arco",
+          "category": "decoracao",
+          "image": "/packs/estudio-exemplo/arco.png",
+          "defaultWidth": 240,
+          "defaultHeight": 343,
+          "recolorable": true,
+          "defaultColor": "#3A4457",
+          "description": "Forma geométrica recolorível"
+        },
+        {
+          "id": "ex-orbe",
+          "name": "Orbe",
+          "category": "decoracao",
+          "image": "/packs/estudio-exemplo/orbe.png",
+          "defaultWidth": 220,
+          "defaultHeight": 220,
+          "recolorable": true,
+          "defaultColor": "#E09F3E",
+          "description": "Círculo luminoso recolorível"
+        },
+        {
+          "id": "ex-ramo",
+          "name": "Ramo",
+          "category": "decoracao",
+          "image": "/packs/estudio-exemplo/ramo.png",
+          "defaultWidth": 180,
+          "defaultHeight": 240,
+          "recolorable": true,
+          "defaultColor": "#6D927D",
+          "description": "Folhagem minimalista recolorível"
+        },
+        {
+          "id": "ex-divisor",
+          "name": "Divisor",
+          "category": "decoracao",
+          "image": "/packs/estudio-exemplo/divisor.png",
+          "defaultWidth": 420,
+          "defaultHeight": 32,
+          "recolorable": true,
+          "defaultColor": "#CBD5E1",
+          "description": "Linha horizontal com ponto"
+        }
+      ]
+    }
+  ]
+}

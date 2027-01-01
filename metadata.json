@@ -1,0 +1,6 @@
+{
+  "name": "Meu Canto",
+  "description": "Criador visual de papéis de parede personalizados para Windows com zonas de ícones alinhadas à grade real da área de trabalho.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
