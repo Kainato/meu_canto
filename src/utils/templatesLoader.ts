@@ -9,7 +9,7 @@ import type {
   StylePack,
   WallpaperConfig,
 } from '../types/wallpaper';
-import { instantiatePackObject } from './packsLoader';
+import { instantiatePackObject, resolvePublicAssetPath } from './packsLoader';
 import { createDefaultLockScreen, createProjectId } from './projectsStorage';
 
 export interface TemplateZoneDef {
@@ -137,7 +137,7 @@ export const ICON_AREA_OPTIONS: IconAreaOption[] = [
 /** Carrega `/templates.json` dinamicamente, no mesmo formato editável de `/packs.json` */
 export async function loadWallpaperTemplates(): Promise<WallpaperTemplateDef[]> {
   try {
-    const res = await fetch('/templates.json', { cache: 'no-store' });
+    const res = await fetch(resolvePublicAssetPath('templates.json'), { cache: 'no-store' });
     if (!res.ok) return [];
     const data = (await res.json()) as TemplatesPayload;
     if (!data || !Array.isArray(data.templates)) return [];

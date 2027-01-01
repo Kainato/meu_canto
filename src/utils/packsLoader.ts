@@ -9,16 +9,38 @@ import {
 } from '../types/wallpaper';
 
 /**
- * Carrega `/packs.json` dinamicamente (sem precisar recompilar o app ao
+ * Normaliza caminhos em `public/` (ex.: `/packs/...`) para respeitar o `base`
+ * configurado no Vite (funciona tanto na raiz `/` quanto em `/nome-do-repo/` no GitHub Pages).
+ */
+export function resolvePublicAssetPath(assetPath: string): string {
+  if (!assetPath) return assetPath;
+  if (/^(?:https?:|data:|blob:)/i.test(assetPath)) return assetPath;
+  const base = import.meta.env.BASE_URL || '/';
+  const cleanBase = base.endsWith('/') ? base : `${base}/`;
+  const cleanPath = assetPath.replace(/^\/+/, '');
+  return `${cleanBase}${cleanPath}`;
+}
+
+/**
+ * Carrega `public/packs.json` dinamicamente (sem precisar recompilar o app ao
  * adicionar novos pacotes ou trocar imagens PNG em `public/packs/`).
  */
 export async function loadStylePacks(): Promise<StylePack[]> {
   try {
-    const res = await fetch('/packs.json', { cache: 'no-store' });
+    const res = await fetch(resolvePublicAssetPath('packs.json'), { cache: 'no-store' });
     if (!res.ok) return [];
     const data = (await res.json()) as PacksData;
     if (!data || !Array.isArray(data.packs)) return [];
-    return data.packs;
+    return data.packs.map((pack) => ({
+      ...pack,
+      cover: resolvePublicAssetPath(pack.cover),
+      objects: Array.isArray(pack.objects)
+        ? pack.objects.map((obj) => ({
+            ...obj,
+            image: resolvePublicAssetPath(obj.image),
+          }))
+        : [],
+    }));
   } catch {
     return [];
   }
